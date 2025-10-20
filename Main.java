@@ -10,13 +10,13 @@ public class Main {
 		// TODO Auto-generated method stub
 		Affichage TA = new Affichage("AAA");
 		Affichage TB = new Affichage("BB");
-		Affichage TC = new Affichage("CCCC");
-		Affichage TD = new Affichage("DDD");
+		//Affichage TC = new Affichage("CCCC");
+		//Affichage TD = new Affichage("DDD");
 
 		TA.start();
-		TC.start();
+		//TC.start();
 		TB.start();
-		TD.start();
+		//TD.start();
 
 
 	}
